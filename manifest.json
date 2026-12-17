@@ -1,0 +1,27 @@
+{
+  "name": "テストセッケイ｜配点バランスと二元表",
+  "short_name": "テストセッケイ",
+  "description": "定期テストの問題ごとに単元・観点・難易度・配点を入れると、観点別・単元別のバランス、予想平均点、二元表が自動で出ます。テスト後は実際の正答率と比べられます。データは端末の中だけ。",
+  "id": "/test-sekkei/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#14a3b8",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
